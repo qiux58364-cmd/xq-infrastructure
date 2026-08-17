@@ -1,0 +1,49 @@
+# IDE / operating system files
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+
+# Secrets, certificates and signing material
+.env
+.env.*
+!.env.example
+!.env.*.example
+secrets/
+*.pem
+*.key
+*.crt
+*.cer
+*.csr
+*.p12
+*.p8
+*.jks
+*.keystore
+*.mobileprovision
+*.provisionprofile
+
+# Runtime data, databases, backups and logs
+data/
+logs/
+uploads/
+tmp/
+*.log
+*.pid
+*.db
+*.sqlite
+*.sqlite3
+*.sql.gz
+*.dump
+*.bak
+*.backup
+
+# Release artifacts (publish through the download server or GitHub Releases)
+*.apk
+*.aab
+*.ipa
+*.tar.gz
+*.tgz
+*.zip
+*.7z
